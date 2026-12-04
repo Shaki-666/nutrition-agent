@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" role="img" aria-labelledby="title">
+  <title id="title">Shaki 空饮食记录形象</title>
+  <ellipse cx="160" cy="250" rx="113" ry="14" fill="#C8B29B" opacity=".2"/>
+  <path d="M93 89C69 58 80 39 113 66M225 89c24-31 13-50-20-23" fill="#E9B7B0" stroke="#4A4542" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="159" cy="118" r="69" fill="#E9B7B0" stroke="#4A4542" stroke-width="6"/>
+  <circle cx="132" cy="119" r="6" fill="#4A4542"/><circle cx="188" cy="119" r="6" fill="#4A4542"/>
+  <rect x="126" y="138" width="68" height="43" rx="22" fill="#F3D6D1" stroke="#4A4542" stroke-width="5"/>
+  <circle cx="148" cy="158" r="5" fill="#4A4542"/><circle cx="172" cy="158" r="5" fill="#4A4542"/>
+  <path d="M89 173c18 13 29 32 35 56M231 173c-18 13-29 32-35 56" fill="none" stroke="#4A4542" stroke-width="8" stroke-linecap="round"/>
+  <path d="M80 205h160c-4 31-35 48-80 48s-76-17-80-48Z" fill="#F8F5F1" stroke="#4A4542" stroke-width="6"/>
+  <path d="M128 218h64" stroke="#C8B29B" stroke-width="5" stroke-linecap="round"/>
+</svg>

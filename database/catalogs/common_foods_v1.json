@@ -1,0 +1,1594 @@
+{
+  "catalog_version": "common-foods-v1",
+  "basis": "per_100g_edible_portion",
+  "sources": [
+    {
+      "key": "sr",
+      "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_json_2018-04.zip",
+      "version": "2018-04",
+      "sha256": "0fe8ae486a2c8eb42cb96413f058deb51863a46c8fb8eeb4b1fb45006dd338ef",
+      "license": "CC0 1.0",
+      "retrieved_on": "2026-10-14"
+    },
+    {
+      "key": "survey",
+      "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_json_2024-10-31.zip",
+      "version": "2024-10-31",
+      "sha256": "dfb06ae7ddc397ccd570b91c14b75438ab2ba39f64f22d321f61d4a52a77f3eb",
+      "license": "CC0 1.0",
+      "retrieved_on": "2026-10-14"
+    },
+    {
+      "key": "foundation",
+      "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_json_2026-04-30.zip",
+      "version": "2026-04-30",
+      "sha256": "186e988ec542e913f51ef62b86a47758e8cdd0d1dc3889e7b055581f3c09c77a",
+      "license": "CC0 1.0",
+      "retrieved_on": "2026-10-14"
+    }
+  ],
+  "foods": [
+    {
+      "name": "鸡胸肉（去皮，生）",
+      "canonical_name": "usda-fdc-171077",
+      "source": "USDA FoodData Central sr 2018-04",
+      "source_license": "CC0 1.0",
+      "source_reference": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+      "data_confidence": "verified",
+      "nutrients_per_100g": {
+        "energy_kcal": 120,
+        "protein_g": 22.5,
+        "carbohydrate_g": 0.0,
+        "fat_g": 2.62,
+        "fiber_g": 0.0,
+        "sodium_mg": 45.0
+      },
+      "aliases": [
+        "鸡胸肉",
+        "去皮鸡胸肉"
+      ],
+      "portions": [],
+      "nutrient_provenance": {
+        "energy_kcal": {
+          "source": "USDA FDC 171077 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "protein_g": {
+          "source": "USDA FDC 171077 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "carbohydrate_g": {
+          "source": "USDA FDC 171077 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fat_g": {
+          "source": "USDA FDC 171077 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fiber_g": {
+          "source": "USDA FDC 171077 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "sodium_mg": {
+          "source": "USDA FDC 171077 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        }
+      },
+      "upstream": {
+        "fdc_id": 171077,
+        "dataset": "sr",
+        "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+        "approximate_food_reference": false,
+        "nutrients": {
+          "energy_kcal": {
+            "nutrient_id": 1008,
+            "unit": "kcal",
+            "amount_per_100g": 120
+          },
+          "protein_g": {
+            "nutrient_id": 1003,
+            "unit": "g",
+            "amount_per_100g": 22.5
+          },
+          "carbohydrate_g": {
+            "nutrient_id": 1005,
+            "unit": "g",
+            "amount_per_100g": 0.0
+          },
+          "fat_g": {
+            "nutrient_id": 1004,
+            "unit": "g",
+            "amount_per_100g": 2.62
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0.0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 45.0
+          }
+        }
+      }
+    },
+    {
+      "name": "鸡胸肉（去皮，烤熟）",
+      "canonical_name": "usda-fdc-171477",
+      "source": "USDA FoodData Central sr 2018-04",
+      "source_license": "CC0 1.0",
+      "source_reference": "https://fdc.nal.usda.gov/food-details/171477/nutrients",
+      "data_confidence": "verified",
+      "nutrients_per_100g": {
+        "energy_kcal": 165,
+        "protein_g": 31.0,
+        "carbohydrate_g": 0.0,
+        "fat_g": 3.57,
+        "fiber_g": 0.0,
+        "sodium_mg": 74.0
+      },
+      "aliases": [
+        "烤鸡胸肉",
+        "熟鸡胸肉"
+      ],
+      "portions": [],
+      "nutrient_provenance": {
+        "energy_kcal": {
+          "source": "USDA FDC 171477 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "protein_g": {
+          "source": "USDA FDC 171477 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "carbohydrate_g": {
+          "source": "USDA FDC 171477 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fat_g": {
+          "source": "USDA FDC 171477 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fiber_g": {
+          "source": "USDA FDC 171477 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "sodium_mg": {
+          "source": "USDA FDC 171477 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        }
+      },
+      "upstream": {
+        "fdc_id": 171477,
+        "dataset": "sr",
+        "description": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+        "approximate_food_reference": false,
+        "nutrients": {
+          "energy_kcal": {
+            "nutrient_id": 1008,
+            "unit": "kcal",
+            "amount_per_100g": 165
+          },
+          "protein_g": {
+            "nutrient_id": 1003,
+            "unit": "g",
+            "amount_per_100g": 31.0
+          },
+          "carbohydrate_g": {
+            "nutrient_id": 1005,
+            "unit": "g",
+            "amount_per_100g": 0.0
+          },
+          "fat_g": {
+            "nutrient_id": 1004,
+            "unit": "g",
+            "amount_per_100g": 3.57
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0.0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 74.0
+          }
+        }
+      }
+    },
+    {
+      "name": "牛肉（西冷盖部，去脂瘦肉，生）",
+      "canonical_name": "usda-fdc-172173",
+      "source": "USDA FoodData Central sr 2018-04",
+      "source_license": "CC0 1.0",
+      "source_reference": "https://fdc.nal.usda.gov/food-details/172173/nutrients",
+      "data_confidence": "verified",
+      "nutrients_per_100g": {
+        "energy_kcal": 134,
+        "protein_g": 21.4,
+        "carbohydrate_g": 0.0,
+        "fat_g": 5.36,
+        "fiber_g": 0.0,
+        "sodium_mg": 55.0
+      },
+      "aliases": [
+        "牛肉",
+        "瘦牛肉"
+      ],
+      "portions": [],
+      "nutrient_provenance": {
+        "energy_kcal": {
+          "source": "USDA FDC 172173 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "protein_g": {
+          "source": "USDA FDC 172173 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "carbohydrate_g": {
+          "source": "USDA FDC 172173 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fat_g": {
+          "source": "USDA FDC 172173 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fiber_g": {
+          "source": "USDA FDC 172173 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "sodium_mg": {
+          "source": "USDA FDC 172173 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        }
+      },
+      "upstream": {
+        "fdc_id": 172173,
+        "dataset": "sr",
+        "description": "Beef, loin, top sirloin cap steak, boneless, separable lean only, trimmed to 1/8\" fat, all grades, raw",
+        "approximate_food_reference": false,
+        "nutrients": {
+          "energy_kcal": {
+            "nutrient_id": 1008,
+            "unit": "kcal",
+            "amount_per_100g": 134
+          },
+          "protein_g": {
+            "nutrient_id": 1003,
+            "unit": "g",
+            "amount_per_100g": 21.4
+          },
+          "carbohydrate_g": {
+            "nutrient_id": 1005,
+            "unit": "g",
+            "amount_per_100g": 0.0
+          },
+          "fat_g": {
+            "nutrient_id": 1004,
+            "unit": "g",
+            "amount_per_100g": 5.36
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0.0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 55.0
+          }
+        }
+      }
+    },
+    {
+      "name": "牛肉（绞肉，90%瘦肉，生）",
+      "canonical_name": "usda-fdc-174030",
+      "source": "USDA FoodData Central sr 2018-04",
+      "source_license": "CC0 1.0",
+      "source_reference": "https://fdc.nal.usda.gov/food-details/174030/nutrients",
+      "data_confidence": "verified",
+      "nutrients_per_100g": {
+        "energy_kcal": 176,
+        "protein_g": 20.0,
+        "carbohydrate_g": 0.0,
+        "fat_g": 10.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 66.0
+      },
+      "aliases": [
+        "牛肉糜",
+        "绞牛肉"
+      ],
+      "portions": [],
+      "nutrient_provenance": {
+        "energy_kcal": {
+          "source": "USDA FDC 174030 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "protein_g": {
+          "source": "USDA FDC 174030 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "carbohydrate_g": {
+          "source": "USDA FDC 174030 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fat_g": {
+          "source": "USDA FDC 174030 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fiber_g": {
+          "source": "USDA FDC 174030 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "sodium_mg": {
+          "source": "USDA FDC 174030 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        }
+      },
+      "upstream": {
+        "fdc_id": 174030,
+        "dataset": "sr",
+        "description": "Beef, ground, 90% lean meat / 10% fat, raw",
+        "approximate_food_reference": false,
+        "nutrients": {
+          "energy_kcal": {
+            "nutrient_id": 1008,
+            "unit": "kcal",
+            "amount_per_100g": 176
+          },
+          "protein_g": {
+            "nutrient_id": 1003,
+            "unit": "g",
+            "amount_per_100g": 20.0
+          },
+          "carbohydrate_g": {
+            "nutrient_id": 1005,
+            "unit": "g",
+            "amount_per_100g": 0.0
+          },
+          "fat_g": {
+            "nutrient_id": 1004,
+            "unit": "g",
+            "amount_per_100g": 10.0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0.0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 66.0
+          }
+        }
+      }
+    },
+    {
+      "name": "猪肉（里脊，去脂瘦肉，生）",
+      "canonical_name": "usda-fdc-168249",
+      "source": "USDA FoodData Central sr 2018-04",
+      "source_license": "CC0 1.0",
+      "source_reference": "https://fdc.nal.usda.gov/food-details/168249/nutrients",
+      "data_confidence": "verified",
+      "nutrients_per_100g": {
+        "energy_kcal": 109,
+        "protein_g": 21.0,
+        "carbohydrate_g": 0.0,
+        "fat_g": 2.17,
+        "fiber_g": 0.0,
+        "sodium_mg": 53.0
+      },
+      "aliases": [
+        "猪肉",
+        "猪里脊",
+        "瘦猪肉"
+      ],
+      "portions": [],
+      "nutrient_provenance": {
+        "energy_kcal": {
+          "source": "USDA FDC 168249 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "protein_g": {
+          "source": "USDA FDC 168249 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "carbohydrate_g": {
+          "source": "USDA FDC 168249 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fat_g": {
+          "source": "USDA FDC 168249 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fiber_g": {
+          "source": "USDA FDC 168249 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "sodium_mg": {
+          "source": "USDA FDC 168249 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        }
+      },
+      "upstream": {
+        "fdc_id": 168249,
+        "dataset": "sr",
+        "description": "Pork, fresh, loin, tenderloin, separable lean only, raw",
+        "approximate_food_reference": false,
+        "nutrients": {
+          "energy_kcal": {
+            "nutrient_id": 1008,
+            "unit": "kcal",
+            "amount_per_100g": 109
+          },
+          "protein_g": {
+            "nutrient_id": 1003,
+            "unit": "g",
+            "amount_per_100g": 21.0
+          },
+          "carbohydrate_g": {
+            "nutrient_id": 1005,
+            "unit": "g",
+            "amount_per_100g": 0.0
+          },
+          "fat_g": {
+            "nutrient_id": 1004,
+            "unit": "g",
+            "amount_per_100g": 2.17
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0.0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 53.0
+          }
+        }
+      }
+    },
+    {
+      "name": "猪肉（里脊，含脂肪，生）",
+      "canonical_name": "usda-fdc-168312",
+      "source": "USDA FoodData Central sr 2018-04",
+      "source_license": "CC0 1.0",
+      "source_reference": "https://fdc.nal.usda.gov/food-details/168312/nutrients",
+      "data_confidence": "verified",
+      "nutrients_per_100g": {
+        "energy_kcal": 120,
+        "protein_g": 20.6,
+        "carbohydrate_g": 0.0,
+        "fat_g": 3.53,
+        "fiber_g": 0.0,
+        "sodium_mg": 52.0
+      },
+      "aliases": [
+        "含脂猪里脊"
+      ],
+      "portions": [],
+      "nutrient_provenance": {
+        "energy_kcal": {
+          "source": "USDA FDC 168312 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "protein_g": {
+          "source": "USDA FDC 168312 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "carbohydrate_g": {
+          "source": "USDA FDC 168312 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fat_g": {
+          "source": "USDA FDC 168312 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fiber_g": {
+          "source": "USDA FDC 168312 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "sodium_mg": {
+          "source": "USDA FDC 168312 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        }
+      },
+      "upstream": {
+        "fdc_id": 168312,
+        "dataset": "sr",
+        "description": "Pork, fresh, loin, tenderloin, separable lean and fat, raw",
+        "approximate_food_reference": false,
+        "nutrients": {
+          "energy_kcal": {
+            "nutrient_id": 1008,
+            "unit": "kcal",
+            "amount_per_100g": 120
+          },
+          "protein_g": {
+            "nutrient_id": 1003,
+            "unit": "g",
+            "amount_per_100g": 20.6
+          },
+          "carbohydrate_g": {
+            "nutrient_id": 1005,
+            "unit": "g",
+            "amount_per_100g": 0.0
+          },
+          "fat_g": {
+            "nutrient_id": 1004,
+            "unit": "g",
+            "amount_per_100g": 3.53
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0.0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 52.0
+          }
+        }
+      }
+    },
+    {
+      "name": "鱼肉（罗非鱼，生）",
+      "canonical_name": "usda-fdc-175176",
+      "source": "USDA FoodData Central sr 2018-04",
+      "source_license": "CC0 1.0",
+      "source_reference": "https://fdc.nal.usda.gov/food-details/175176/nutrients",
+      "data_confidence": "verified",
+      "nutrients_per_100g": {
+        "energy_kcal": 96.0,
+        "protein_g": 20.1,
+        "carbohydrate_g": 0.0,
+        "fat_g": 1.7,
+        "fiber_g": 0.0,
+        "sodium_mg": 52.0
+      },
+      "aliases": [
+        "鱼肉",
+        "罗非鱼"
+      ],
+      "portions": [],
+      "nutrient_provenance": {
+        "energy_kcal": {
+          "source": "USDA FDC 175176 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "protein_g": {
+          "source": "USDA FDC 175176 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "carbohydrate_g": {
+          "source": "USDA FDC 175176 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fat_g": {
+          "source": "USDA FDC 175176 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fiber_g": {
+          "source": "USDA FDC 175176 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "sodium_mg": {
+          "source": "USDA FDC 175176 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        }
+      },
+      "upstream": {
+        "fdc_id": 175176,
+        "dataset": "sr",
+        "description": "Fish, tilapia, raw",
+        "approximate_food_reference": false,
+        "nutrients": {
+          "energy_kcal": {
+            "nutrient_id": 1008,
+            "unit": "kcal",
+            "amount_per_100g": 96.0
+          },
+          "protein_g": {
+            "nutrient_id": 1003,
+            "unit": "g",
+            "amount_per_100g": 20.1
+          },
+          "carbohydrate_g": {
+            "nutrient_id": 1005,
+            "unit": "g",
+            "amount_per_100g": 0.0
+          },
+          "fat_g": {
+            "nutrient_id": 1004,
+            "unit": "g",
+            "amount_per_100g": 1.7
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0.0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 52.0
+          }
+        }
+      }
+    },
+    {
+      "name": "鱼肉（野生大西洋鲑鱼，生）",
+      "canonical_name": "usda-fdc-173686",
+      "source": "USDA FoodData Central sr 2018-04",
+      "source_license": "CC0 1.0",
+      "source_reference": "https://fdc.nal.usda.gov/food-details/173686/nutrients",
+      "data_confidence": "verified",
+      "nutrients_per_100g": {
+        "energy_kcal": 142,
+        "protein_g": 19.8,
+        "carbohydrate_g": 0.0,
+        "fat_g": 6.34,
+        "fiber_g": 0.0,
+        "sodium_mg": 44.0
+      },
+      "aliases": [
+        "鲑鱼",
+        "三文鱼"
+      ],
+      "portions": [],
+      "nutrient_provenance": {
+        "energy_kcal": {
+          "source": "USDA FDC 173686 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "protein_g": {
+          "source": "USDA FDC 173686 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "carbohydrate_g": {
+          "source": "USDA FDC 173686 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fat_g": {
+          "source": "USDA FDC 173686 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fiber_g": {
+          "source": "USDA FDC 173686 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "sodium_mg": {
+          "source": "USDA FDC 173686 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        }
+      },
+      "upstream": {
+        "fdc_id": 173686,
+        "dataset": "sr",
+        "description": "Fish, salmon, Atlantic, wild, raw",
+        "approximate_food_reference": false,
+        "nutrients": {
+          "energy_kcal": {
+            "nutrient_id": 1008,
+            "unit": "kcal",
+            "amount_per_100g": 142
+          },
+          "protein_g": {
+            "nutrient_id": 1003,
+            "unit": "g",
+            "amount_per_100g": 19.8
+          },
+          "carbohydrate_g": {
+            "nutrient_id": 1005,
+            "unit": "g",
+            "amount_per_100g": 0.0
+          },
+          "fat_g": {
+            "nutrient_id": 1004,
+            "unit": "g",
+            "amount_per_100g": 6.34
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0.0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 44.0
+          }
+        }
+      }
+    },
+    {
+      "name": "虾（生，参考可食部分）",
+      "canonical_name": "usda-fdc-175179",
+      "source": "USDA FoodData Central sr 2018-04",
+      "source_license": "CC0 1.0",
+      "source_reference": "https://fdc.nal.usda.gov/food-details/175179/nutrients",
+      "data_confidence": "verified",
+      "nutrients_per_100g": {
+        "energy_kcal": 85.0,
+        "protein_g": 20.1,
+        "carbohydrate_g": 0.0,
+        "fat_g": 0.51,
+        "fiber_g": null,
+        "sodium_mg": 119
+      },
+      "aliases": [
+        "虾",
+        "虾仁"
+      ],
+      "portions": [],
+      "nutrient_provenance": {
+        "energy_kcal": {
+          "source": "USDA FDC 175179 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "protein_g": {
+          "source": "USDA FDC 175179 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "carbohydrate_g": {
+          "source": "USDA FDC 175179 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fat_g": {
+          "source": "USDA FDC 175179 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "sodium_mg": {
+          "source": "USDA FDC 175179 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        }
+      },
+      "upstream": {
+        "fdc_id": 175179,
+        "dataset": "sr",
+        "description": "Crustaceans, shrimp, raw",
+        "approximate_food_reference": false,
+        "nutrients": {
+          "energy_kcal": {
+            "nutrient_id": 1008,
+            "unit": "kcal",
+            "amount_per_100g": 85.0
+          },
+          "protein_g": {
+            "nutrient_id": 1003,
+            "unit": "g",
+            "amount_per_100g": 20.1
+          },
+          "carbohydrate_g": {
+            "nutrient_id": 1005,
+            "unit": "g",
+            "amount_per_100g": 0.0
+          },
+          "fat_g": {
+            "nutrient_id": 1004,
+            "unit": "g",
+            "amount_per_100g": 0.51
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 119
+          }
+        }
+      }
+    },
+    {
+      "name": "面条（熟，FNDDS综合参考）",
+      "canonical_name": "usda-fdc-2708352",
+      "source": "USDA FoodData Central survey 2024-10-31",
+      "source_license": "CC0 1.0",
+      "source_reference": "https://fdc.nal.usda.gov/food-details/2708352/nutrients",
+      "data_confidence": "verified",
+      "nutrients_per_100g": {
+        "energy_kcal": 137,
+        "protein_g": 4.51,
+        "carbohydrate_g": 25.0,
+        "fat_g": 2.06,
+        "fiber_g": 1.2,
+        "sodium_mg": 236
+      },
+      "aliases": [
+        "面条",
+        "熟面条"
+      ],
+      "portions": [],
+      "nutrient_provenance": {
+        "energy_kcal": {
+          "source": "USDA FDC 2708352 (survey)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "protein_g": {
+          "source": "USDA FDC 2708352 (survey)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "carbohydrate_g": {
+          "source": "USDA FDC 2708352 (survey)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fat_g": {
+          "source": "USDA FDC 2708352 (survey)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fiber_g": {
+          "source": "USDA FDC 2708352 (survey)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "sodium_mg": {
+          "source": "USDA FDC 2708352 (survey)",
+          "confidence": "verified",
+          "is_estimated": false
+        }
+      },
+      "upstream": {
+        "fdc_id": 2708352,
+        "dataset": "survey",
+        "description": "Noodles, cooked",
+        "approximate_food_reference": false,
+        "nutrients": {
+          "energy_kcal": {
+            "nutrient_id": 1008,
+            "unit": "kcal",
+            "amount_per_100g": 137
+          },
+          "protein_g": {
+            "nutrient_id": 1003,
+            "unit": "g",
+            "amount_per_100g": 4.51
+          },
+          "carbohydrate_g": {
+            "nutrient_id": 1005,
+            "unit": "g",
+            "amount_per_100g": 25.0
+          },
+          "fat_g": {
+            "nutrient_id": 1004,
+            "unit": "g",
+            "amount_per_100g": 2.06
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 1.2
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 236
+          }
+        }
+      }
+    },
+    {
+      "name": "红薯（生）",
+      "canonical_name": "usda-fdc-168482",
+      "source": "USDA FoodData Central sr 2018-04",
+      "source_license": "CC0 1.0",
+      "source_reference": "https://fdc.nal.usda.gov/food-details/168482/nutrients",
+      "data_confidence": "verified",
+      "nutrients_per_100g": {
+        "energy_kcal": 86.0,
+        "protein_g": 1.57,
+        "carbohydrate_g": 20.1,
+        "fat_g": 0.05,
+        "fiber_g": 3.0,
+        "sodium_mg": 55.0
+      },
+      "aliases": [
+        "红薯",
+        "番薯",
+        "甘薯"
+      ],
+      "portions": [],
+      "nutrient_provenance": {
+        "energy_kcal": {
+          "source": "USDA FDC 168482 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "protein_g": {
+          "source": "USDA FDC 168482 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "carbohydrate_g": {
+          "source": "USDA FDC 168482 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fat_g": {
+          "source": "USDA FDC 168482 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fiber_g": {
+          "source": "USDA FDC 168482 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "sodium_mg": {
+          "source": "USDA FDC 168482 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        }
+      },
+      "upstream": {
+        "fdc_id": 168482,
+        "dataset": "sr",
+        "description": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
+        "approximate_food_reference": false,
+        "nutrients": {
+          "energy_kcal": {
+            "nutrient_id": 1008,
+            "unit": "kcal",
+            "amount_per_100g": 86.0
+          },
+          "protein_g": {
+            "nutrient_id": 1003,
+            "unit": "g",
+            "amount_per_100g": 1.57
+          },
+          "carbohydrate_g": {
+            "nutrient_id": 1005,
+            "unit": "g",
+            "amount_per_100g": 20.1
+          },
+          "fat_g": {
+            "nutrient_id": 1004,
+            "unit": "g",
+            "amount_per_100g": 0.05
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 3.0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 55.0
+          }
+        }
+      }
+    },
+    {
+      "name": "玉米（甜黄玉米，水煮，无加盐）",
+      "canonical_name": "usda-fdc-169999",
+      "source": "USDA FoodData Central sr 2018-04",
+      "source_license": "CC0 1.0",
+      "source_reference": "https://fdc.nal.usda.gov/food-details/169999/nutrients",
+      "data_confidence": "verified",
+      "nutrients_per_100g": {
+        "energy_kcal": 96.0,
+        "protein_g": 3.41,
+        "carbohydrate_g": 21.0,
+        "fat_g": 1.5,
+        "fiber_g": 2.4,
+        "sodium_mg": 1.0
+      },
+      "aliases": [
+        "玉米",
+        "甜玉米"
+      ],
+      "portions": [],
+      "nutrient_provenance": {
+        "energy_kcal": {
+          "source": "USDA FDC 169999 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "protein_g": {
+          "source": "USDA FDC 169999 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "carbohydrate_g": {
+          "source": "USDA FDC 169999 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fat_g": {
+          "source": "USDA FDC 169999 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fiber_g": {
+          "source": "USDA FDC 169999 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "sodium_mg": {
+          "source": "USDA FDC 169999 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        }
+      },
+      "upstream": {
+        "fdc_id": 169999,
+        "dataset": "sr",
+        "description": "Corn, sweet, yellow, cooked, boiled, drained, without salt",
+        "approximate_food_reference": false,
+        "nutrients": {
+          "energy_kcal": {
+            "nutrient_id": 1008,
+            "unit": "kcal",
+            "amount_per_100g": 96.0
+          },
+          "protein_g": {
+            "nutrient_id": 1003,
+            "unit": "g",
+            "amount_per_100g": 3.41
+          },
+          "carbohydrate_g": {
+            "nutrient_id": 1005,
+            "unit": "g",
+            "amount_per_100g": 21.0
+          },
+          "fat_g": {
+            "nutrient_id": 1004,
+            "unit": "g",
+            "amount_per_100g": 1.5
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 2.4
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 1.0
+          }
+        }
+      }
+    },
+    {
+      "name": "圣女果（小番茄参考：葡萄番茄，生）",
+      "canonical_name": "usda-fdc-321360",
+      "source": "USDA FoodData Central foundation 2026-04-30",
+      "source_license": "CC0 1.0",
+      "source_reference": "https://fdc.nal.usda.gov/food-details/321360/nutrients",
+      "data_confidence": "estimated",
+      "nutrients_per_100g": {
+        "energy_kcal": 27.0,
+        "protein_g": 0.83,
+        "carbohydrate_g": 5.51,
+        "fat_g": 0.63,
+        "fiber_g": 2.1,
+        "sodium_mg": 6.0
+      },
+      "aliases": [
+        "圣女果",
+        "小番茄",
+        "葡萄番茄"
+      ],
+      "portions": [],
+      "nutrient_provenance": {
+        "energy_kcal": {
+          "source": "USDA FDC 321360 (foundation)",
+          "confidence": "estimated",
+          "is_estimated": true
+        },
+        "protein_g": {
+          "source": "USDA FDC 321360 (foundation)",
+          "confidence": "estimated",
+          "is_estimated": true
+        },
+        "carbohydrate_g": {
+          "source": "USDA FDC 321360 (foundation)",
+          "confidence": "estimated",
+          "is_estimated": true
+        },
+        "fat_g": {
+          "source": "USDA FDC 321360 (foundation)",
+          "confidence": "estimated",
+          "is_estimated": true
+        },
+        "fiber_g": {
+          "source": "USDA FDC 321360 (foundation)",
+          "confidence": "estimated",
+          "is_estimated": true
+        },
+        "sodium_mg": {
+          "source": "USDA FDC 321360 (foundation)",
+          "confidence": "estimated",
+          "is_estimated": true
+        }
+      },
+      "upstream": {
+        "fdc_id": 321360,
+        "dataset": "foundation",
+        "description": "Tomatoes, grape, raw",
+        "approximate_food_reference": true,
+        "nutrients": {
+          "energy_kcal": {
+            "nutrient_id": 1008,
+            "unit": "kcal",
+            "amount_per_100g": 27.0
+          },
+          "protein_g": {
+            "nutrient_id": 1003,
+            "unit": "g",
+            "amount_per_100g": 0.83
+          },
+          "carbohydrate_g": {
+            "nutrient_id": 1005,
+            "unit": "g",
+            "amount_per_100g": 5.51
+          },
+          "fat_g": {
+            "nutrient_id": 1004,
+            "unit": "g",
+            "amount_per_100g": 0.63
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 2.1
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 6.0
+          }
+        }
+      }
+    },
+    {
+      "name": "西红柿（红熟番茄，生）",
+      "canonical_name": "usda-fdc-170457",
+      "source": "USDA FoodData Central sr 2018-04",
+      "source_license": "CC0 1.0",
+      "source_reference": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+      "data_confidence": "verified",
+      "nutrients_per_100g": {
+        "energy_kcal": 18.0,
+        "protein_g": 0.88,
+        "carbohydrate_g": 3.89,
+        "fat_g": 0.2,
+        "fiber_g": 1.2,
+        "sodium_mg": 5.0
+      },
+      "aliases": [
+        "西红柿",
+        "番茄"
+      ],
+      "portions": [],
+      "nutrient_provenance": {
+        "energy_kcal": {
+          "source": "USDA FDC 170457 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "protein_g": {
+          "source": "USDA FDC 170457 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "carbohydrate_g": {
+          "source": "USDA FDC 170457 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fat_g": {
+          "source": "USDA FDC 170457 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fiber_g": {
+          "source": "USDA FDC 170457 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "sodium_mg": {
+          "source": "USDA FDC 170457 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        }
+      },
+      "upstream": {
+        "fdc_id": 170457,
+        "dataset": "sr",
+        "description": "Tomatoes, red, ripe, raw, year round average",
+        "approximate_food_reference": false,
+        "nutrients": {
+          "energy_kcal": {
+            "nutrient_id": 1008,
+            "unit": "kcal",
+            "amount_per_100g": 18.0
+          },
+          "protein_g": {
+            "nutrient_id": 1003,
+            "unit": "g",
+            "amount_per_100g": 0.88
+          },
+          "carbohydrate_g": {
+            "nutrient_id": 1005,
+            "unit": "g",
+            "amount_per_100g": 3.89
+          },
+          "fat_g": {
+            "nutrient_id": 1004,
+            "unit": "g",
+            "amount_per_100g": 0.2
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 1.2
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 5.0
+          }
+        }
+      }
+    },
+    {
+      "name": "苹果（带皮，生）",
+      "canonical_name": "usda-fdc-171688",
+      "source": "USDA FoodData Central sr 2018-04",
+      "source_license": "CC0 1.0",
+      "source_reference": "https://fdc.nal.usda.gov/food-details/171688/nutrients",
+      "data_confidence": "verified",
+      "nutrients_per_100g": {
+        "energy_kcal": 52.0,
+        "protein_g": 0.26,
+        "carbohydrate_g": 13.8,
+        "fat_g": 0.17,
+        "fiber_g": 2.4,
+        "sodium_mg": 1.0
+      },
+      "aliases": [
+        "苹果",
+        "带皮苹果"
+      ],
+      "portions": [],
+      "nutrient_provenance": {
+        "energy_kcal": {
+          "source": "USDA FDC 171688 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "protein_g": {
+          "source": "USDA FDC 171688 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "carbohydrate_g": {
+          "source": "USDA FDC 171688 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fat_g": {
+          "source": "USDA FDC 171688 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fiber_g": {
+          "source": "USDA FDC 171688 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "sodium_mg": {
+          "source": "USDA FDC 171688 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        }
+      },
+      "upstream": {
+        "fdc_id": 171688,
+        "dataset": "sr",
+        "description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+        "approximate_food_reference": false,
+        "nutrients": {
+          "energy_kcal": {
+            "nutrient_id": 1008,
+            "unit": "kcal",
+            "amount_per_100g": 52.0
+          },
+          "protein_g": {
+            "nutrient_id": 1003,
+            "unit": "g",
+            "amount_per_100g": 0.26
+          },
+          "carbohydrate_g": {
+            "nutrient_id": 1005,
+            "unit": "g",
+            "amount_per_100g": 13.8
+          },
+          "fat_g": {
+            "nutrient_id": 1004,
+            "unit": "g",
+            "amount_per_100g": 0.17
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 2.4
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 1.0
+          }
+        }
+      }
+    },
+    {
+      "name": "生菜（绿叶，生）",
+      "canonical_name": "usda-fdc-169249",
+      "source": "USDA FoodData Central sr 2018-04",
+      "source_license": "CC0 1.0",
+      "source_reference": "https://fdc.nal.usda.gov/food-details/169249/nutrients",
+      "data_confidence": "verified",
+      "nutrients_per_100g": {
+        "energy_kcal": 15.0,
+        "protein_g": 1.36,
+        "carbohydrate_g": 2.87,
+        "fat_g": 0.15,
+        "fiber_g": 1.3,
+        "sodium_mg": 28.0
+      },
+      "aliases": [
+        "生菜",
+        "绿叶生菜"
+      ],
+      "portions": [],
+      "nutrient_provenance": {
+        "energy_kcal": {
+          "source": "USDA FDC 169249 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "protein_g": {
+          "source": "USDA FDC 169249 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "carbohydrate_g": {
+          "source": "USDA FDC 169249 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fat_g": {
+          "source": "USDA FDC 169249 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fiber_g": {
+          "source": "USDA FDC 169249 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "sodium_mg": {
+          "source": "USDA FDC 169249 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        }
+      },
+      "upstream": {
+        "fdc_id": 169249,
+        "dataset": "sr",
+        "description": "Lettuce, green leaf, raw",
+        "approximate_food_reference": false,
+        "nutrients": {
+          "energy_kcal": {
+            "nutrient_id": 1008,
+            "unit": "kcal",
+            "amount_per_100g": 15.0
+          },
+          "protein_g": {
+            "nutrient_id": 1003,
+            "unit": "g",
+            "amount_per_100g": 1.36
+          },
+          "carbohydrate_g": {
+            "nutrient_id": 1005,
+            "unit": "g",
+            "amount_per_100g": 2.87
+          },
+          "fat_g": {
+            "nutrient_id": 1004,
+            "unit": "g",
+            "amount_per_100g": 0.15
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 1.3
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 28.0
+          }
+        }
+      }
+    },
+    {
+      "name": "酸奶（原味，全脂）",
+      "canonical_name": "usda-fdc-171284",
+      "source": "USDA FoodData Central sr 2018-04",
+      "source_license": "CC0 1.0",
+      "source_reference": "https://fdc.nal.usda.gov/food-details/171284/nutrients",
+      "data_confidence": "verified",
+      "nutrients_per_100g": {
+        "energy_kcal": 61.0,
+        "protein_g": 3.47,
+        "carbohydrate_g": 4.66,
+        "fat_g": 3.25,
+        "fiber_g": 0.0,
+        "sodium_mg": 46.0
+      },
+      "aliases": [
+        "酸奶",
+        "原味酸奶"
+      ],
+      "portions": [],
+      "nutrient_provenance": {
+        "energy_kcal": {
+          "source": "USDA FDC 171284 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "protein_g": {
+          "source": "USDA FDC 171284 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "carbohydrate_g": {
+          "source": "USDA FDC 171284 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fat_g": {
+          "source": "USDA FDC 171284 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "fiber_g": {
+          "source": "USDA FDC 171284 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        },
+        "sodium_mg": {
+          "source": "USDA FDC 171284 (sr)",
+          "confidence": "verified",
+          "is_estimated": false
+        }
+      },
+      "upstream": {
+        "fdc_id": 171284,
+        "dataset": "sr",
+        "description": "Yogurt, plain, whole milk",
+        "approximate_food_reference": false,
+        "nutrients": {
+          "energy_kcal": {
+            "nutrient_id": 1008,
+            "unit": "kcal",
+            "amount_per_100g": 61.0
+          },
+          "protein_g": {
+            "nutrient_id": 1003,
+            "unit": "g",
+            "amount_per_100g": 3.47
+          },
+          "carbohydrate_g": {
+            "nutrient_id": 1005,
+            "unit": "g",
+            "amount_per_100g": 4.66
+          },
+          "fat_g": {
+            "nutrient_id": 1004,
+            "unit": "g",
+            "amount_per_100g": 3.25
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0.0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 46.0
+          }
+        }
+      }
+    },
+    {
+      "name": "馒头（营养数据待补充）",
+      "canonical_name": "local-unverified-mantou-v1",
+      "source": "待补充：未取得匹配的授权营养数据",
+      "source_license": null,
+      "source_reference": null,
+      "data_confidence": "estimated",
+      "nutrients_per_100g": {
+        "energy_kcal": null,
+        "protein_g": null,
+        "carbohydrate_g": null,
+        "fat_g": null,
+        "fiber_g": null,
+        "sodium_mg": null
+      },
+      "aliases": [
+        "馒头",
+        "白馒头"
+      ],
+      "portions": [],
+      "nutrient_provenance": {},
+      "upstream": null
+    }
+  ]
+}

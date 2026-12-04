@@ -1,0 +1,347 @@
+[
+  {
+    "reviewed_on": "2026-10-09",
+    "review_due": "2027-04-09",
+    "status": "active",
+    "published": null,
+    "document_key": "fda-protein",
+    "version": "reviewed-2026-10-09",
+    "title": "FDA 营养标签科普：蛋白质的基本作用",
+    "institution": "U.S. Food and Drug Administration",
+    "source_url": "https://www.accessdata.fda.gov/scripts/interactivenutritionfactslabel/protein.cfm",
+    "license": "FDA-public-domain",
+    "license_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+    "attribution": "来源 FDA；原创中文概括，未复制图像或美国每日建议摄入量。",
+    "scope": "一般基础知识；原资料面向美国读者，不将美国 DV 或人群数值作为中国用户的目标。",
+    "chunks": [
+      {
+        "evidence_key": "fda-protein-2026",
+        "topic": "protein",
+        "claim_key": "protein-basics",
+        "kind": "science",
+        "location": "What It Does",
+        "content": "蛋白质帮助身体构建和修复组织，是肌肉等组织的组成部分；这说明蛋白质的重要性，并不直接决定某个人的摄入目标。",
+        "search_terms": "protein 蛋白质的基本作用"
+      }
+    ]
+  },
+  {
+    "reviewed_on": "2026-10-09",
+    "review_due": "2027-04-09",
+    "status": "active",
+    "published": null,
+    "document_key": "fda-carbs",
+    "version": "reviewed-2026-10-09",
+    "title": "FDA 营养标签科普：碳水化合物的基本作用",
+    "institution": "U.S. Food and Drug Administration",
+    "source_url": "https://www.accessdata.fda.gov/scripts/interactivenutritionfactslabel/total-carbohydrate.cfm",
+    "license": "FDA-public-domain",
+    "license_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+    "attribution": "来源 FDA；原创中文概括，未复制图像或美国每日建议摄入量。",
+    "scope": "一般基础知识；原资料面向美国读者，不将美国 DV 或人群数值作为中国用户的目标。",
+    "chunks": [
+      {
+        "evidence_key": "fda-carbs-2026",
+        "topic": "carbs",
+        "claim_key": "carbs-basics",
+        "kind": "science",
+        "location": "What It Does",
+        "content": "碳水化合物为身体提供能量。身体可将其分解为葡萄糖，供细胞、组织和器官使用；这里是基础作用说明。",
+        "search_terms": "carbs 碳水化合物的基本作用"
+      }
+    ]
+  },
+  {
+    "reviewed_on": "2026-10-09",
+    "review_due": "2027-04-09",
+    "status": "active",
+    "published": null,
+    "document_key": "fda-fat",
+    "version": "reviewed-2026-10-09",
+    "title": "FDA 营养标签科普：脂肪的基本作用",
+    "institution": "U.S. Food and Drug Administration",
+    "source_url": "https://www.accessdata.fda.gov/scripts/interactivenutritionfactslabel/total-fat.cfm",
+    "license": "FDA-public-domain",
+    "license_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+    "attribution": "来源 FDA；原创中文概括，未复制图像或美国每日建议摄入量。",
+    "scope": "一般基础知识；原资料面向美国读者，不将美国 DV 或人群数值作为中国用户的目标。",
+    "chunks": [
+      {
+        "evidence_key": "fda-fat-2026",
+        "topic": "fat",
+        "claim_key": "fat-basics",
+        "kind": "science",
+        "location": "What It Does",
+        "content": "脂肪提供能量，也是细胞膜的重要组成部分，并帮助吸收脂溶性维生素；不能把脂肪简单理解为应当完全避免的营养素。",
+        "search_terms": "fat 脂肪的基本作用"
+      }
+    ]
+  },
+  {
+    "reviewed_on": "2026-10-09",
+    "review_due": "2027-04-09",
+    "status": "active",
+    "published": null,
+    "document_key": "fda-energy",
+    "version": "reviewed-2026-10-09",
+    "title": "FDA 营养标签科普：热量与能量平衡",
+    "institution": "U.S. Food and Drug Administration",
+    "source_url": "https://www.accessdata.fda.gov/scripts/interactivenutritionfactslabel/calories.cfm",
+    "license": "FDA-public-domain",
+    "license_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+    "attribution": "来源 FDA；原创中文概括，未复制图像或美国每日建议摄入量。",
+    "scope": "一般基础知识；原资料面向美国读者，不将美国 DV 或人群数值作为中国用户的目标。",
+    "chunks": [
+      {
+        "evidence_key": "fda-energy-2026",
+        "topic": "energy",
+        "claim_key": "energy-basics",
+        "kind": "science",
+        "location": "Calories",
+        "content": "体重管理与摄入和消耗的能量平衡有关。个人能量需求受年龄、计算所需性别、身高、体重和活动水平影响；一般资料不能替代个人目标计算。",
+        "search_terms": "energy 热量与能量平衡"
+      }
+    ]
+  },
+  {
+    "reviewed_on": "2026-10-09",
+    "review_due": "2027-04-09",
+    "status": "active",
+    "published": null,
+    "document_key": "fda-sodium",
+    "version": "reviewed-2026-10-09",
+    "title": "FDA 营养标签科普：如何理解钠",
+    "institution": "U.S. Food and Drug Administration",
+    "source_url": "https://www.accessdata.fda.gov/scripts/interactivenutritionfactslabel/sodium.cfm",
+    "license": "FDA-public-domain",
+    "license_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+    "attribution": "来源 FDA；原创中文概括，未复制图像或美国每日建议摄入量。",
+    "scope": "一般基础知识；原资料面向美国读者，不将美国 DV 或人群数值作为中国用户的目标。",
+    "chunks": [
+      {
+        "evidence_key": "fda-sodium-2026",
+        "topic": "sodium",
+        "claim_key": "sodium-basics",
+        "kind": "science",
+        "location": "What It Is / What It Does / Action Steps",
+        "content": "钠是矿物质，与食盐并不是同一个概念；它参与体液平衡、肌肉收缩和神经功能。比较食品时应先看钠的实际含量及标签计量基准。",
+        "search_terms": "sodium 如何理解钠"
+      }
+    ]
+  },
+  {
+    "reviewed_on": "2026-10-09",
+    "review_due": "2027-04-09",
+    "status": "active",
+    "published": null,
+    "document_key": "fda-sugar",
+    "version": "reviewed-2026-10-09",
+    "title": "FDA 营养标签科普：糖与总碳水",
+    "institution": "U.S. Food and Drug Administration",
+    "source_url": "https://www.accessdata.fda.gov/scripts/interactivenutritionfactslabel/total-carbohydrate.cfm",
+    "license": "FDA-public-domain",
+    "license_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+    "attribution": "来源 FDA；原创中文概括，未复制图像或美国每日建议摄入量。",
+    "scope": "一般基础知识；原资料面向美国读者，不将美国 DV 或人群数值作为中国用户的目标。",
+    "chunks": [
+      {
+        "evidence_key": "fda-sugar-2026",
+        "topic": "sugar",
+        "claim_key": "sugar-basics",
+        "kind": "science",
+        "location": "What It Is",
+        "content": "糖属于碳水化合物。总糖包括食物天然存在的糖与加工时添加的糖；总碳水、总糖、添加糖不是同一个字段。",
+        "search_terms": "sugar 糖与总碳水"
+      }
+    ]
+  },
+  {
+    "reviewed_on": "2026-10-09",
+    "review_due": "2027-04-09",
+    "status": "active",
+    "published": null,
+    "document_key": "fda-fiber",
+    "version": "reviewed-2026-10-09",
+    "title": "FDA 营养标签科普：膳食纤维是什么",
+    "institution": "U.S. Food and Drug Administration",
+    "source_url": "https://www.accessdata.fda.gov/scripts/interactivenutritionfactslabel/total-carbohydrate.cfm",
+    "license": "FDA-public-domain",
+    "license_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+    "attribution": "来源 FDA；原创中文概括，未复制图像或美国每日建议摄入量。",
+    "scope": "一般基础知识；原资料面向美国读者，不将美国 DV 或人群数值作为中国用户的目标。",
+    "chunks": [
+      {
+        "evidence_key": "fda-fiber-2026",
+        "topic": "fiber",
+        "claim_key": "fiber-basics",
+        "kind": "science",
+        "location": "What It Is / Where It Is Found",
+        "content": "膳食纤维属于碳水化合物，不能在小肠中轻易被消化。植物性食物是其来源之一；没有标签或记录数据时不能假设摄入为零。",
+        "search_terms": "fiber 膳食纤维是什么"
+      }
+    ]
+  },
+  {
+    "reviewed_on": "2026-10-09",
+    "review_due": "2027-04-09",
+    "status": "active",
+    "published": null,
+    "document_key": "fda-label",
+    "version": "reviewed-2026-10-09",
+    "title": "How to Understand and Use the Nutrition Facts Label",
+    "institution": "U.S. Food and Drug Administration",
+    "source_url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+    "license": "FDA-public-domain",
+    "license_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+    "attribution": "来源 FDA；中文概括，未复制示例标签图片。",
+    "scope": "每份与实际食用量的通用阅读原则；美国 DV 不等同于中国 NRV。",
+    "chunks": [
+      {
+        "evidence_key": "fda-label-2026",
+        "topic": "label",
+        "claim_key": "label-basis",
+        "kind": "science",
+        "location": "Serving Information / The Percent Daily Value",
+        "content": "营养值必须连同标签标注的份量一起阅读；一份不一定等于整包装。百分比表示相对参考值的比例，不是营养素的克数。食品记录应按真实标签基准和食用量换算。",
+        "search_terms": "label 营养成分表 营养标签 每份 百分比 NRV"
+      }
+    ]
+  },
+  {
+    "reviewed_on": "2026-10-09",
+    "review_due": "2027-04-09",
+    "status": "active",
+    "published": "2017-06-20",
+    "document_key": "issn-protein",
+    "version": "2017",
+    "title": "International Society of Sports Nutrition Position Stand: protein and exercise",
+    "institution": "International Society of Sports Nutrition / JISSN",
+    "source_url": "https://link.springer.com/article/10.1186/s12970-017-0177-8",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Jäger R, Kerksick CM, Campbell BI, et al., JISSN 14:20 (2017), DOI 10.1186/s12970-017-0177-8。中文概括，已改写。",
+    "scope": "健康运动人群的立场综述；不是中国 DRIs、疾病处方或个体化诊断。2017 年资料按复核期限管理。",
+    "chunks": [
+      {
+        "evidence_key": "issn-protein-2017",
+        "topic": "protein",
+        "claim_key": "exercise-protein-range",
+        "kind": "science",
+        "location": "Abstract — Position statement, points 1–2",
+        "content": "该运动营养立场文件指出，力量训练与蛋白质摄入均可促进肌肉蛋白合成；对大多数运动人群，日总蛋白质 1.4–2.0 g/kg 是一般参考范围。具体需要量仍受训练及能量摄入等因素影响。",
+        "search_terms": "protein 蛋白质 增肌 力量训练 健身"
+      }
+    ]
+  },
+  {
+    "reviewed_on": "2026-10-09",
+    "review_due": "2027-04-09",
+    "status": "active",
+    "published": "2008",
+    "document_key": "nist-energy",
+    "version": "SP811-2008",
+    "title": "NIST Guide to the SI — Conversion Factors",
+    "institution": "National Institute of Standards and Technology",
+    "source_url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "license": "NIST-public-information",
+    "license_url": "https://www.nist.gov/copyrights-disclaimers",
+    "attribution": "NIST SP 811，热化学 calorie 转换条目；原创中文单位说明。",
+    "scope": "单位换算；这里采用热化学 kcal，不提供个人摄入建议。",
+    "chunks": [
+      {
+        "evidence_key": "nist-units-2008",
+        "topic": "units",
+        "claim_key": "kj-kcal",
+        "kind": "science",
+        "location": "Appendix B.8 — calorie (thermochemical)",
+        "content": "kJ 和 kcal 都是能量单位。按热化学定义，1 kcal = 4.184 kJ；将标签能量从 kJ 转为 kcal 时除以 4.184。单位转换不会改变标签的每100g、每100ml或每份基准。",
+        "search_terms": "units kJ kcal 千焦 千卡 大卡 换算"
+      }
+    ]
+  },
+  {
+    "reviewed_on": "2026-10-09",
+    "review_due": "2027-04-09",
+    "status": "active",
+    "published": null,
+    "document_key": "nutrition-agent-v1",
+    "version": "v1",
+    "title": "Nutrition Agent 已验收的 v1 产品规则",
+    "institution": "Nutrition Agent",
+    "source_url": null,
+    "license": "project-original",
+    "license_url": null,
+    "attribution": "项目原创说明；依据已验收 Nutrition Engine 和数据语义编写。",
+    "scope": "产品默认规则和估算方法，不能称作中国膳食指南或疾病治疗依据。",
+    "chunks": [
+      {
+        "evidence_key": "app-energy-v1",
+        "topic": "energy",
+        "claim_key": "app-energy-rule",
+        "kind": "product_rule",
+        "location": "Nutrition Engine v1 / goal adjustment",
+        "content": "App v1 根据身体档案计算 BMR 与 TDEE；减脂在估算维持热量上减少300 kcal，增肌增加300 kcal，维持不作此调整。这是已验收的产品默认策略，当前目标须以计算接口返回值为准。",
+        "search_terms": "energy 热量 减脂 增肌 维持 目标"
+      },
+      {
+        "evidence_key": "app-cycle-v1",
+        "topic": "cycle",
+        "claim_key": "app-cycle-rule",
+        "kind": "product_rule",
+        "location": "Nutrition Engine v1 / calculate_day_targets",
+        "content": "App 将一周目标热量分配到训练日与休息日，保持周总目标守恒。蛋白质和脂肪目标保持相同，碳水随当日热量调整。这属于产品分配规则，不代表所有人必须采用热量循环；当天类型由已确认选择提供。",
+        "search_terms": "cycle 训练日 休息日 热量循环 目标"
+      },
+      {
+        "evidence_key": "app-protein-v1",
+        "topic": "protein",
+        "claim_key": "app-protein-rule",
+        "kind": "product_rule",
+        "location": "Nutrition Engine v1 / macros",
+        "content": "App v1 的蛋白质目标：增肌和减脂使用体重乘以1.8 g/kg，维持使用1.6 g/kg。这里说明产品默认公式；个人目标数字由原计算服务提供，并不是文献对每个人的精确处方。",
+        "search_terms": "protein 蛋白质 增肌 减脂 维持 目标"
+      },
+      {
+        "evidence_key": "app-progress-v1",
+        "topic": "progress",
+        "claim_key": "app-data-completeness",
+        "kind": "product_rule",
+        "location": "Daily summary / incomplete_fields",
+        "content": "今日统计只汇总已保存的实际记录。某项营养素数据缺失时，该项总摄入保持未知，不能按零判断达标。未选择当天类型时同时展示两套目标；未记录的饮食也不在统计中。",
+        "search_terms": "progress 达标 够了吗 完成情况 今天 实际记录"
+      }
+    ]
+  },
+  {
+    "reviewed_on": "2026-10-09",
+    "review_due": "2027-04-09",
+    "status": "catalog_only",
+    "published": "2022",
+    "document_key": "cns-guidelines",
+    "title": "中国居民膳食指南（2022）",
+    "version": "2022",
+    "institution": "中国营养学会",
+    "source_url": "https://dg.cnsoc.org/",
+    "license": "permission-not-established",
+    "license_url": null,
+    "attribution": "仅保存出版物目录事实和官方来源，不导入正文、图表或数值表。",
+    "scope": "中国人群参考资料；正文使用授权尚未取得。",
+    "chunks": []
+  },
+  {
+    "reviewed_on": "2026-10-09",
+    "review_due": "2027-04-09",
+    "status": "catalog_only",
+    "published": "2023",
+    "document_key": "cns-dri",
+    "title": "中国居民膳食营养素参考摄入量（2023版）",
+    "version": "2023",
+    "institution": "中国营养学会",
+    "source_url": "https://www.cnsoc.org/drpostand/",
+    "license": "permission-not-established",
+    "license_url": null,
+    "attribution": "仅保存出版物目录事实和官方来源，不导入正文、图表或数值表。",
+    "scope": "中国人群参考资料；正文使用授权尚未取得。",
+    "chunks": []
+  }
+]

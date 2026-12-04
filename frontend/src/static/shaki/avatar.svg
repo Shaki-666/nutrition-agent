@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title">
+  <title id="title">Shaki 粉色小猪头像</title>
+  <circle cx="120" cy="120" r="112" fill="#F8F5F1"/>
+  <path d="M59 89C38 61 48 40 79 61l18 20M181 89c21-28 11-49-20-28l-18 20" fill="#E9B7B0" stroke="#4A4542" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M47 128c0-61 32-97 73-97s73 36 73 97c0 55-30 83-73 83s-73-28-73-83Z" fill="#E9B7B0" stroke="#4A4542" stroke-width="6"/>
+  <path d="M59 91c12-28 33-44 59-47-2 24-15 46-36 59-10 6-20 9-29 8 1-7 3-14 6-20Z" fill="#D59693"/>
+  <circle cx="88" cy="125" r="6" fill="#4A4542"/><circle cx="152" cy="125" r="6" fill="#4A4542"/>
+  <rect x="82" y="145" width="76" height="46" rx="23" fill="#F3D6D1" stroke="#4A4542" stroke-width="5"/>
+  <ellipse cx="107" cy="168" rx="5" ry="7" fill="#4A4542"/><ellipse cx="133" cy="168" rx="5" ry="7" fill="#4A4542"/>
+  <path d="M104 198c10 7 22 7 32 0" fill="none" stroke="#4A4542" stroke-width="4" stroke-linecap="round"/>
+</svg>

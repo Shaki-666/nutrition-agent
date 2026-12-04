@@ -1,0 +1,3 @@
+<script setup lang="ts">import ShakiHead from './ShakiHead.vue'; withDefaults(defineProps<{title:string;note?:string;action?:string}>(),{note:'',action:''}); defineEmits<{action:[]}>()</script>
+<template><view class="card empty-state"><ShakiHead state="empty" :size="170"/><view class="empty-title">{{title}}</view><view v-if="note" class="muted">{{note}}</view><button v-if="action" class="button secondary small" @click="$emit('action')">{{action}}</button></view></template>
+<style scoped>.empty-state{display:flex;flex-direction:column;align-items:center;padding:36rpx;text-align:center}.empty-title{font-size: var(--font-body);font-weight:720;margin:4rpx 0 8rpx}.button{margin-top:20rpx}</style>

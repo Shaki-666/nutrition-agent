@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">Shaki 俏皮灵动方案 B</title>
+  <desc id="desc">一只耳朵微微不对称、表情灵动的原创粉色小猪头像。</desc>
+  <defs>
+    <linearGradient id="face" x1=".15" y1="0" x2=".85" y2="1">
+      <stop offset="0" stop-color="#FFDCD8"/>
+      <stop offset=".62" stop-color="#F7B7B5"/>
+      <stop offset="1" stop-color="#EEA2A5"/>
+    </linearGradient>
+  </defs>
+  <path d="M91 90C62 51 37 65 49 107c8 28 30 38 49 23" fill="#F4AFB1" stroke="#292725" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M229 91c38-25 55-3 33 35-13 22-33 24-46 7" fill="#F4AFB1" stroke="#292725" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160 57c70 0 107 47 107 111 0 70-42 103-106 103-65 0-108-35-108-103C53 101 93 57 160 57Z" fill="url(#face)" stroke="#292725" stroke-width="9"/>
+  <path d="M72 129c19-41 51-61 97-66-14 29-36 51-74 72" fill="#E68F95" opacity=".7"/>
+  <path d="M102 139c10-10 24-11 35-2" fill="none" stroke="#292725" stroke-width="7" stroke-linecap="round"/>
+  <path d="M185 135c11-8 26-5 34 5" fill="none" stroke="#292725" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="120" cy="155" rx="14" ry="18" fill="#292725"/>
+  <ellipse cx="202" cy="155" rx="14" ry="18" fill="#292725"/>
+  <circle cx="125" cy="149" r="5" fill="#FFFFFF"/>
+  <circle cx="207" cy="149" r="5" fill="#FFFFFF"/>
+  <ellipse cx="92" cy="197" rx="25" ry="12" fill="#E98990" opacity=".38"/>
+  <ellipse cx="228" cy="197" rx="25" ry="12" fill="#E98990" opacity=".38"/>
+  <path d="M111 199c3-24 21-38 49-38 30 0 48 15 51 39 2 24-19 42-51 42-31 0-52-18-49-43Z" fill="#FFE6E0" stroke="#292725" stroke-width="8"/>
+  <ellipse cx="140" cy="201" rx="7" ry="10" fill="#514B48" transform="rotate(-8 140 201)"/>
+  <ellipse cx="181" cy="199" rx="7" ry="10" fill="#514B48" transform="rotate(8 181 199)"/>
+  <path d="M145 251c10 7 22 7 32-1" fill="none" stroke="#292725" stroke-width="7" stroke-linecap="round"/>
+</svg>

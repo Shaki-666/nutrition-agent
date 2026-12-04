@@ -1,0 +1,11 @@
+<script setup lang="ts">
+import type { MealRead } from '../../types/api'
+import { localTime } from '../api/nutrition'
+defineProps<{ meal: MealRead; editable?: boolean; amount?: string; busy?: boolean }>()
+const emit=defineEmits<{ save: []; remove: []; 'update:amount': [value:string] }>()
+const format=(value:number|null,unit='')=>value===null?'未知':`${value}${unit}`
+const mealTime=localTime
+function updateAmount(event: Event) { emit('update:amount', String((event as CustomEvent<{ value: string }>).detail.value)) }
+</script>
+<template><view class="card meal-card"><view class="row"><view><view class="meal-title">{{ meal.food_name || `食品 #${meal.food_id || meal.user_food_id}` }}</view><view class="food-amount">{{ meal.amount }}{{ meal.unit }}</view><view class="meal-meta">{{ mealTime(meal.consumed_at) }}</view></view><text class="tag" :class="{blush:meal.confidence==='estimated'}">{{ meal.confidence==='verified'?'已核验':'估算' }}</text></view><view class="meal-numbers"><view><view class="meal-number-label">热量</view><view class="meal-number-value" :class="{unknown:meal.energy_kcal===null}">{{ format(meal.energy_kcal,' kcal') }}</view></view><view><view class="meal-number-label">蛋白质</view><view class="meal-number-value" :class="{unknown:meal.protein_g===null}">{{ format(meal.protein_g,'g') }}</view></view><view><view class="meal-number-label">成本</view><view class="meal-number-value" :class="{unknown:meal.cost_cny===null}">{{ format(meal.cost_cny,' 元') }}</view></view></view><view class="meal-meta">碳水 {{ format(meal.carbohydrate_g,'g') }} · 脂肪 {{ format(meal.fat_g,'g') }}</view><view v-if="editable" class="inline-edit"><input class="input" type="digit" :value="amount" :placeholder="`食用量（${meal.unit}）`" @input="updateAmount"/><button class="button small" :disabled="busy" @click="$emit('save')">{{ busy?'保存中…':'保存重算' }}</button></view><view v-if="editable" class="meal-delete" @click="$emit('remove')">删除记录</view></view></template>
+<style scoped>.food-amount{font-size:var(--font-amount);font-weight:600;margin-top:8px}.meal-number-value{font-size:var(--font-body);white-space:nowrap}.meal-numbers{gap:8px}@media(max-width:350px){.meal-numbers{grid-template-columns:1fr;gap:12px}}.meal-delete{margin-top:16rpx;color:var(--danger);font-size: var(--font-aux);text-align:right}.inline-edit{margin-top:20rpx}</style>

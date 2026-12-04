@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">Shaki 圆润元气方案 A</title>
+  <desc id="desc">一只圆润、对称、眼神明亮的原创粉色小猪头像。</desc>
+  <defs>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD8D5"/>
+      <stop offset="1" stop-color="#F1A9A7"/>
+    </linearGradient>
+    <linearGradient id="snout" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE8E3"/>
+      <stop offset="1" stop-color="#F7C6C2"/>
+    </linearGradient>
+  </defs>
+  <path d="M86 83C52 50 35 70 52 113c10 25 32 31 48 15" fill="#F3B0AF" stroke="#292725" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M234 83c34-33 51-13 34 30-10 25-32 31-48 15" fill="#F3B0AF" stroke="#292725" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="160" cy="164" r="108" fill="url(#face)" stroke="#292725" stroke-width="9"/>
+  <path d="M82 118c13-31 41-50 77-55-12 28-33 51-64 67" fill="#E99598" opacity=".72"/>
+  <ellipse cx="104" cy="191" rx="24" ry="13" fill="#EB8F91" opacity=".42"/>
+  <ellipse cx="216" cy="191" rx="24" ry="13" fill="#EB8F91" opacity=".42"/>
+  <ellipse cx="119" cy="147" rx="15" ry="19" fill="#292725"/>
+  <ellipse cx="201" cy="147" rx="15" ry="19" fill="#292725"/>
+  <circle cx="124" cy="141" r="5.5" fill="#FFFFFF"/>
+  <circle cx="206" cy="141" r="5.5" fill="#FFFFFF"/>
+  <ellipse cx="160" cy="195" rx="52" ry="38" fill="url(#snout)" stroke="#292725" stroke-width="8"/>
+  <ellipse cx="140" cy="196" rx="7.5" ry="11" fill="#514B48"/>
+  <ellipse cx="180" cy="196" rx="7.5" ry="11" fill="#514B48"/>
+  <path d="M139 226c12 11 30 11 42 0" fill="none" stroke="#292725" stroke-width="7" stroke-linecap="round"/>
+</svg>

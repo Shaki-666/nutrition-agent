@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Shaki A flat happy">
+<g fill="#FBE5E3" stroke="#8B665E" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M34 87C12 67 15 38 35 32C51 27 66 34 78 46L66 91Z"/>
+ <path d="M222 87C244 67 241 38 221 32C205 27 190 34 178 46L190 91Z"/>
+ <path d="M33 81C20 101 8 132 11 157C14 206 63 232 128 232C193 232 242 206 245 157C248 132 236 101 223 81C214 69 201 59 188 53C169 39 149 32 128 32C107 32 87 39 68 53C55 59 42 69 33 81Z"/>
+</g>
+<g fill="#F2BDBD"><path d="M31 70C26 59 28 48 36 46C43 44 50 47 54 51Z"/><path d="M225 70C230 59 228 48 220 46C213 44 206 47 202 51Z"/></g>
+<g fill="#F5CDD0"><ellipse cx="58" cy="166" rx="22" ry="21"/><ellipse cx="198" cy="166" rx="22" ry="21"/></g>
+<ellipse cx="128" cy="145" rx="23" ry="16" fill="#F2BDBD"/>
+<g stroke="#8B665E" stroke-width="5" stroke-linecap="round"><path d="M120 143V147"/><path d="M136 143V147"/></g>
+<g fill="none" stroke="#493532" stroke-width="7" stroke-linecap="round"><path d="M66 134Q79 112 92 134"/><path d="M164 134Q177 112 190 134"/></g><g fill="none" stroke="#8B665E" stroke-width="4.5" stroke-linecap="round"><path d="M69 106Q77 98 85 100"/><path d="M171 100Q179 98 187 106"/></g><path d="M110 173Q128 182 146 173Q143 198 128 199Q113 198 110 173Z" fill="#493532" stroke="#8B665E" stroke-width="3.5" stroke-linejoin="round"/><path d="M115 187Q128 177 141 187Q137 195 128 195Q119 195 115 187Z" fill="#F2BDBD"/></svg>

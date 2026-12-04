@@ -1,0 +1,30 @@
+{
+  "pages": [
+    { "path": "pages/index/index", "style": { "navigationStyle": "custom", "navigationBarTitleText": "今日营养" } },
+    { "path": "pages/foods/search", "style": { "navigationBarTitleText": "食品搜索" } },
+    { "path": "pages/meals/index", "style": { "navigationStyle": "custom", "navigationBarTitleText": "饮食记录" } },
+    { "path": "pages/pantry/index", "style": { "navigationBarTitleText": "个人食材库" } },
+    { "path": "pages/stats/index", "style": { "navigationBarTitleText": "营养统计" } },
+    { "path": "pages/profile/index", "style": { "navigationBarTitleText": "身体资料" } },
+    { "path": "pages/ai/index", "style": { "navigationStyle": "custom", "navigationBarTitleText": "AI 助手" } },
+    { "path": "pages/planning/index", "style": { "navigationBarTitleText": "饮食偏好与搭配" } },
+    { "path": "pages/weight/index", "style": { "navigationBarTitleText": "体重记录" } }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarBackgroundColor": "#F7F5F1",
+    "backgroundColor": "#F7F5F1"
+  },
+  "tabBar": {
+    "color": "#77716B",
+    "selectedColor": "#596F5B",
+    "backgroundColor": "#FFFFFF",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "今日", "iconPath": "static/tabbar/home.png", "selectedIconPath": "static/tabbar/home-active.png" },
+      { "pagePath": "pages/foods/search", "text": "食品", "iconPath": "static/tabbar/search.png", "selectedIconPath": "static/tabbar/search-active.png" },
+      { "pagePath": "pages/meals/index", "text": "记录", "iconPath": "static/tabbar/record.png", "selectedIconPath": "static/tabbar/record-active.png" },
+      { "pagePath": "pages/stats/index", "text": "统计", "iconPath": "static/tabbar/stats.png", "selectedIconPath": "static/tabbar/stats-active.png" },
+      { "pagePath": "pages/profile/index", "text": "我的", "iconPath": "static/tabbar/profile.png", "selectedIconPath": "static/tabbar/profile-active.png" }
+    ]
+  }
+}

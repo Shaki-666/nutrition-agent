@@ -1,0 +1,2 @@
+<script setup lang="ts">withDefaults(defineProps<{ label: string; disabled?: boolean; secondary?: boolean; danger?: boolean; small?: boolean }>(), { disabled:false,secondary:false,danger:false,small:false }); defineEmits<{ click: [] }>()</script>
+<template><button class="button" :class="{ secondary, danger, small }" :disabled="disabled" @click="$emit('click')">{{ disabled ? '请稍候…' : label }}</button></template>

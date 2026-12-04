@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" role="img" aria-labelledby="title">
+  <title id="title">Shaki 打卡成就与温和提醒形象</title>
+  <ellipse cx="154" cy="252" rx="102" ry="13" fill="#A9B7A5" opacity=".2"/>
+  <path d="M86 97C63 66 75 48 107 73M214 96c22-30 10-48-21-23" fill="#E9B7B0" stroke="#4A4542" stroke-width="6" stroke-linejoin="round"/>
+  <ellipse cx="151" cy="187" rx="82" ry="65" fill="#E9B7B0" stroke="#4A4542" stroke-width="6"/>
+  <circle cx="151" cy="121" r="66" fill="#E9B7B0" stroke="#4A4542" stroke-width="6"/>
+  <path d="M107 103c12-26 31-40 54-44-1 26-16 50-42 62-8-4-12-10-12-18Z" fill="#D59693"/>
+  <path d="M121 119c4 5 10 5 14 0M172 119c4 5 10 5 14 0" fill="none" stroke="#4A4542" stroke-width="5" stroke-linecap="round"/>
+  <rect x="119" y="138" width="65" height="41" rx="21" fill="#F3D6D1" stroke="#4A4542" stroke-width="5"/>
+  <circle cx="140" cy="158" r="5" fill="#4A4542"/><circle cx="163" cy="158" r="5" fill="#4A4542"/>
+  <path d="M89 181c-18-12-31 4-20 15M214 178c19-21 39-19 52-9" fill="none" stroke="#4A4542" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="257" cy="151" r="34" fill="#F8F5F1" stroke="#4A4542" stroke-width="5"/>
+  <path d="M258 168c-4-27 6-43 28-49-1 22-12 38-28 49ZM255 167c-6-18-18-27-35-26 4 17 16 27 35 26Z" fill="#A9B7A5" stroke="#4A4542" stroke-width="3" stroke-linejoin="round"/>
+</svg>

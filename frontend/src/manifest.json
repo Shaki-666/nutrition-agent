@@ -1,0 +1,33 @@
+{
+  "name": "Nutrition Agent",
+  "appid": "__UNI__26A5C001",
+  "description": "Local-first nutrition tracking MVP",
+  "versionName": "0.3.0.3",
+  "versionCode": "303",
+  "vueVersion": "3",
+  "transformPx": false,
+  "h5": {
+    "router": {
+      "mode": "hash"
+    }
+  },
+  "app-plus": {
+    "usingComponents": true,
+    "nvueStyleCompiler": "uni-app",
+    "modules": {
+      "Barcode": {},
+      "Camera": {}
+    },
+    "distribute": {
+      "android": {
+        "permissions": [
+          "<uses-permission android:name=\"android.permission.CAMERA\"/>",
+          "<uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\"/>"
+        ]
+      }
+    }
+  },
+  "uniStatistics": {
+    "enable": false
+  }
+}

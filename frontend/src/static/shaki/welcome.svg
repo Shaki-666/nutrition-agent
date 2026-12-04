@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" role="img" aria-labelledby="title">
+  <title id="title">Shaki 首页欢迎形象</title>
+  <ellipse cx="195" cy="270" rx="112" ry="15" fill="#D59693" opacity=".18"/>
+  <path d="M114 93C84 55 99 34 137 66M249 92c30-37 14-58-24-26" fill="#E9B7B0" stroke="#4A4542" stroke-width="6" stroke-linejoin="round"/>
+  <ellipse cx="181" cy="194" rx="92" ry="75" fill="#E9B7B0" stroke="#4A4542" stroke-width="6"/>
+  <circle cx="181" cy="112" r="70" fill="#E9B7B0" stroke="#4A4542" stroke-width="6"/>
+  <path d="M123 91c13-29 36-45 64-48-1 31-20 58-50 70-10-5-15-13-14-22Z" fill="#D59693"/>
+  <circle cx="153" cy="112" r="6" fill="#4A4542"/><circle cx="210" cy="112" r="6" fill="#4A4542"/>
+  <rect x="147" y="131" width="68" height="44" rx="22" fill="#F3D6D1" stroke="#4A4542" stroke-width="5"/>
+  <circle cx="169" cy="152" r="5" fill="#4A4542"/><circle cx="193" cy="152" r="5" fill="#4A4542"/>
+  <path d="M112 183c20 8 38 25 52 51M250 178c-20 10-37 28-49 55" fill="none" stroke="#4A4542" stroke-width="8" stroke-linecap="round"/>
+  <path d="M133 216h98l-12 49h-74Z" fill="#F8F5F1" stroke="#4A4542" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M153 223c16 9 39 9 57 0" fill="none" stroke="#A9B7A5" stroke-width="5" stroke-linecap="round"/>
+  <path d="M95 219c-15-14-28-1-18 11 8 9 20 2 14-6" fill="none" stroke="#4A4542" stroke-width="6" stroke-linecap="round"/>
+</svg>

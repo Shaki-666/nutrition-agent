@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Shaki 鼓励">
+  <g fill="none" stroke="#514A47" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M91 94C72 69 53 73 58 103c4 22 20 31 39 21" fill="#F8DCD7"/><path d="M229 94c19-25 38-21 33 9-4 22-20 31-39 21" fill="#F8DCD7"/><path d="M78 102c-8-15-12-20-14-20 1 14 7 24 17 29" fill="#F5CBC7" stroke="none"/><path d="M242 102c8-15 12-20 14-20-1 14-7 24-17 29" fill="#F5CBC7" stroke="none"/><circle cx="160" cy="166" r="104" fill="#F8DCD7"/></g>
+  <ellipse cx="98" cy="194" rx="17" ry="7.5" fill="#F4C9C6" opacity=".5"/><ellipse cx="222" cy="194" rx="17" ry="7.5" fill="#F4C9C6" opacity=".5"/><path d="M116 136l20-3M184 133l20 3" stroke="#514A47" stroke-width="5" stroke-linecap="round"/><ellipse cx="126" cy="155" rx="9" ry="12" fill="#3F3A38"/><path d="M184 158c7 7 14 7 20 0" fill="none" stroke="#3F3A38" stroke-width="7" stroke-linecap="round"/><circle cx="129" cy="151" r="3" fill="#FFF"/>
+  <ellipse cx="160" cy="201" rx="42" ry="29" fill="#FBE9E5" stroke="#514A47" stroke-width="6"/><ellipse cx="145" cy="202" rx="4.8" ry="6.8" fill="#665E5A"/><ellipse cx="175" cy="202" rx="4.8" ry="6.8" fill="#665E5A"/><path d="M146 233c8 9 20 9 28 0" fill="none" stroke="#514A47" stroke-width="5" stroke-linecap="round"/>
+</svg>
+
